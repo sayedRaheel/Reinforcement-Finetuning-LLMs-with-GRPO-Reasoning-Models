@@ -2,7 +2,7 @@
 
 A short, practical guide to reinforcement learning–based fine-tuning of LLMs using GRPO, demonstrated through a Wordle example.
 
-## Videos & Topics
+## Topics
 - Introduction
 - Introduction to Reinforcement Learning
 - Benefits of Reinforcement Fine-Tuning
